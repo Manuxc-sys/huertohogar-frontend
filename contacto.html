@@ -15,24 +15,34 @@
 <body>
 
   <!-- NAVBAR -->
-  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
-    <div class="container">
-      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
-        <span class="logo-badge">🥑</span>
-        <span class="brand-title">HuertoHogar</span>
-      </a>
-      <div class="d-flex gap-2 align-items-center ms-auto">
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <span class="logo-badge">🥑</span>
+      <span class="brand-title">HuertoHogar</span>
+    </a>
+
+    <!-- Botón hamburguesa para móviles -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+            aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Contenido colapsable -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <div class="d-flex flex-column flex-lg-row gap-2 align-items-center ms-lg-auto mt-3 mt-lg-0">
         <a href="productos.html" class="btn btn-outline-success">Productos</a>
         <a href="nosotros.html" class="btn btn-outline-secondary">Nosotros</a>
         <a href="blog.html" class="btn btn-outline-info">Blog</a>
-        <a href="contacto.html" class="btn btn-info">Contacto</a>
-        <a href="registro.html" class="btn btn-outline-success">Iniciar / Registrar</a>
+        <a href="contacto.html" class="btn btn-outline-info">Contacto</a>
+        <a href="registro.html" class="btn btn-success">Iniciar / Registrar</a>
         <a href="carrito.html" class="btn btn-warning position-relative">
-          🛒 Carrito <span id="cart-count" class="badge bg-dark position-absolute top-0 start-100 translate-middle">0</span>
+          🛒 Carrito <span id="cart-count" class="badge bg-dark">0</span>
         </a>
       </div>
     </div>
-  </nav>
+  </div>
+</nav>
 
   <!-- MAIN -->
   <main class="container my-5">
