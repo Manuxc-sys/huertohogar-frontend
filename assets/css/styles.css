@@ -1,0 +1,128 @@
+/* Variables de colores y fuentes */
+:root {
+  --color-bg-primary: #F7F7F7;
+  --color-accent-green: #2E8B57;   /* Verde principal */
+  --color-accent-yellow: #FFD700;  /* Amarillo */
+  --color-accent-brown: #8B4513;   /* Café tierra */
+  --color-text-primary: #333333;   /* Texto oscuro */
+  --color-text-secondary: #666666; /* Texto gris */
+  --font-primary: 'Montserrat', sans-serif;
+  --font-heading: 'Playfair Display', serif;
+}
+
+/* Estilos generales del sitio */
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Sección hero (encabezado principal) */
+.hero {
+  background: linear-gradient(180deg, rgba(46,139,87,0.08), rgba(255,255,255,0));
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+
+.title-font {
+  font-family: var(--font-heading);
+  color: var(--color-accent-green);
+}
+
+/* Barra de navegación */
+.logo-badge {
+  font-size: 1.25rem;
+}
+.brand-title {
+  font-weight: 700;
+  color: var(--color-accent-green);
+}
+
+/* Tarjetas (cards) */
+.card .card-title,
+.category-card .card-title {
+  color: var(--color-accent-brown);
+  font-weight: 600;
+}
+
+/* Descripción de las categorías */
+.category-desc {
+  color: var(--color-accent-green);
+  font-size: 0.95rem;
+  margin: 10px 0 15px;
+  line-height: 1.5;
+}
+
+/* Botones */
+.btn-success {
+  background-color: var(--color-accent-green);
+  border-color: var(--color-accent-green);
+}
+.btn-success:hover {
+  background-color: #246b45;
+  border-color: #246b45;
+}
+
+.btn-warning {
+  background-color: var(--color-accent-yellow);
+  border-color: var(--color-accent-yellow);
+  color: #111;
+}
+
+/* Pie de página */
+.main-footer {
+  background-color: white;
+}
+
+/* Mapa */
+#map, #map-nosotros {
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Títulos de sección */
+.section-title {
+  font-family: var(--font-heading);
+  color: var(--color-accent-brown);
+  font-weight: 700;
+}
+
+/* Responsividad básica */
+@media (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
+  }
+}
+
+/* Estilos para el menú hamburguesa */
+.navbar-toggler {
+  border: none;
+  padding: 0.25rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+@media (max-width: 992px) {
+  .navbar-collapse {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 8px;
+  }
+  
+  .navbar-nav .btn {
+    margin: 5px 0;
+    text-align: center;
+    width: 100%;
+  }
+  
+  #cart-count {
+    position: static;
+    transform: none;
+    margin-left: 5px;
+  }
+}
